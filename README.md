@@ -1,10 +1,10 @@
-# 🛡️ End-to-End Real-Time Credit Card Fraud Detection System
+#  End-to-End Real-Time Credit Card Fraud Detection System
 
 An enterprise-grade, microservices-based architecture for simulating, streaming, detecting, and monitoring credit card fraud in real-time. This project leverages **Machine Learning (XGBoost)**, **Apache Kafka**, **Spring Boot**, and **Angular** to provide a complete pipeline from data ingestion to predictive analytics and visualization.
 
 ---
 
-## 📸 Project Screenshots
+## Project Screenshots
 
 ### 1. System Access & Identity
 <div align="center">
@@ -67,7 +67,7 @@ An enterprise-grade, microservices-based architecture for simulating, streaming,
 
 ---
 
-## 🏛️ System Architecture & Tech Stack
+## System Architecture & Tech Stack
 
 The project is built using a modern, highly scalable, and fully containerized stack designed to mimic a real-world banking infrastructure:
 
@@ -82,7 +82,7 @@ The project is built using a modern, highly scalable, and fully containerized st
 
 ---
 
-## 🚀 Quick Start (Running Locally)
+##  Quick Start (Running Locally)
 
 The entire infrastructure is containerized. To spin up the complete system (Backend, Frontend, Database, Kafka, Simulator, and Monitoring) with a single command:
 
@@ -109,22 +109,7 @@ The entire infrastructure is containerized. To spin up the complete system (Back
     ```
 
 ---
-
-## 🌐 Accessing the Services
-
-Once the `docker compose up` command finishes, you can access the various services at the following local URLs:
-
-| Service | Technology | URL / Port | Credentials (If applicable) |
-| :--- | :--- | :--- | :--- |
-| **Web Dashboard** | Angular | `http://localhost:4200` | - |
-| **Backend API** | Spring Boot | `http://localhost:2006` | - |
-| **Monitoring UI** | Grafana | `http://localhost:3001` | Admin / admin |
-| **Metrics Server** | Prometheus | `http://localhost:9090` | - |
-| **Database** | PostgreSQL | `localhost:5433` | User: `postgres` \| Pass: `password` |
-
----
-
-## 🧩 Deep Dive: System Components
+##  Deep Dive: System Components
 
 ### 1. The Data Streaming Pipeline (`fraud-simulator-python`)
 Waiting for real credit card transactions to test a system is impractical. Instead, this Python application acts as a real-time **Kafka Producer**. It reads historical credit card transactions from a massive 150MB dataset (`fraudTest.csv`) and streams them continuously into an Apache Kafka topic. This perfectly mimics a high-throughput, live financial environment.
